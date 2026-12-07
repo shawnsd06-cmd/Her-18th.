@@ -35,9 +35,9 @@
       <div class="corner-flower corner-flower-left"><svg class="ic" aria-hidden="true"><use href="#i-flower"/></svg></div>
       <div class="corner-flower corner-flower-right"><svg class="ic" aria-hidden="true"><use href="#i-flower"/></svg></div>
       <div class="intro-frame">
-        <p class="eyebrow">A tiny celebration made just for you</p>
+        <p class="eyebrow">A tiny celebration and appreciation for Izaaa!!!</p>
         <h1>Happiest 18th<br><span>Birthday, Iza!</span></h1>
-        <p class="intro-subtitle">A little world, filled with little things for you.</p>
+        <p class="intro-subtitle">A little world, filled with all the things you love.</p>
         <button class="gift-button" id="open-gift" aria-label="Open your birthday gift">
           <span class="gift-halo"></span>
           <span class="gift-box">
@@ -48,7 +48,7 @@
           <span class="gift-spark spark-a"><svg class="ic" aria-hidden="true"><use href="#i-spark2"/></svg></span><span class="gift-spark spark-b"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
           <span class="gift-spark spark-c"><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span>
         </button>
-        <p class="tap-hint">you have a surprise waiting for you</p>
+        <p class="tap-hint">Open mo na yung gift mooooo!!!</p>
         <div class="tiny-note">made with a little extra love <span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span></div>
       </div>
       <div class="bottom-doodle"><svg class="ic" aria-hidden="true"><use href="#i-flower"/></svg> &nbsp; <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg> &nbsp; <svg class="ic" aria-hidden="true"><use href="#i-spark2"/></svg> &nbsp; <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg> &nbsp; <svg class="ic" aria-hidden="true"><use href="#i-flower"/></svg></div>
@@ -91,29 +91,29 @@
     <section class="page inner-page" id="album">
       <button class="back-button" data-back="menu" aria-label="Go back"><span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span> back</button>
       <header class="section-heading">
-        <p class="eyebrow">little pieces of happiness</p><h2>The memory <em>wall</em></h2>
+        <p class="eyebrow">little pieces of Iza</p><h2>Iza's Album <em>wall</em></h2>
         <p>A few moments worth keeping close.</p>
       </header>
       <div class="photo-scatter">
   <figure class="photo-card photo-one">
     <img class="photo-img" src="assets/photos/p1.jpg" alt="Photo 1" loading="lazy">
-    <figcaption>the little things <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></figcaption>
+    <figcaption>Softest<svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></figcaption>
   </figure>
   <figure class="photo-card photo-two">
     <img class="photo-img" src="assets/photos/p2.jpg" alt="Photo 2" loading="lazy">
-    <figcaption>a lovely day</figcaption>
+    <figcaption>Kindest</figcaption>
   </figure>
   <figure class="photo-card photo-three">
     <img class="photo-img" src="assets/photos/p3.jpg" alt="Photo 3" loading="lazy">
-    <figcaption>one to remember</figcaption>
+    <figcaption>Genuine</figcaption>
   </figure>
   <figure class="photo-card photo-four">
     <img class="photo-img" src="assets/photos/p4.jpg" alt="Photo 4" loading="lazy">
-    <figcaption>simply you</figcaption>
+    <figcaption>Emphatic</figcaption>
   </figure>
   <figure class="photo-card photo-five">
     <img class="photo-img" src="assets/photos/p5.jpg" alt="Photo 5" loading="lazy">
-    <figcaption>and many more</figcaption>
+    <figcaption>and Loveliest</figcaption>
   </figure>
 </div>
 
@@ -121,17 +121,39 @@
 
     <!-- MUSIC -->
     <section class="page inner-page music-page" id="music">
-      <button class="back-button" data-back="menu" aria-label="Go back"><span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span> back</button>
-      <header class="section-heading"><p class="eyebrow">a song for this little moment</p><h2>Press <em>play</em></h2><p>A little song to keep you company.</p></header>
-      <div class="record-stage">
-        <div class="record-sleeve"><div class="sleeve-flower"><svg class="ic" aria-hidden="true"><use href="#i-flower"/></svg></div><span>for iza, with love</span></div>
-        <div class="vinyl" id="vinyl"><div class="vinyl-label"><span>THE A TEAM</span><small>ED SHEERAN</small><i><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></i></div></div>
-        <div class="record-needle"></div>
-      </div>
-      <div class="track-info"><p class="track-kicker">NOW SPINNING</p><h3>The A Team</h3><p>Ed Sheeran</p></div>
-      <audio id="birthday-audio" preload="none" src="assets/audio/the-a-team.mp3"></audio>
+  <button class="back-button" data-back="menu" aria-label="Go back"><span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span> back</button>
+  <header class="section-heading">
+    <p class="eyebrow">as per your requested song</p>
+    <h2>Press <em>play</em></h2>
+    <p>A little song to remind you to be yourself.</p>
+  </header>
+
+  <div class="player">
+    <div class="car-viewport" id="car-viewport"><div class="car-track" id="car-track"></div></div>
+    <div class="car-dots" id="car-dots"></div>
+
+    <div class="track-info" id="track-info">
+      <p class="track-kicker"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>NOW SPINNING</p>
+      <h3 id="track-title"></h3>
+      <p class="track-artist" id="track-artist"></p>
+      <p class="track-note" id="track-note"></p>
+    </div>
+
+    <div class="progress">
+      <span id="time-cur">0:00</span>
+      <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Song progress">
+      <span id="time-dur">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button class="ctl-btn" id="car-prev" aria-label="Previous song"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
       <button class="play-button" id="play-button"><span class="play-symbol"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></span><span>Play song</span></button>
-    </section>
+      <button class="ctl-btn" id="car-next" aria-label="Next song"><svg class="ic flip" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+
+  <audio id="birthday-audio" preload="none"></audio>
+</section>
 
     <!-- FLOWERS -->
     <section class="page inner-page flowers-page" id="flowers">
@@ -167,13 +189,17 @@
         <p class="final-subtitle">May this new chapter be as lovely as you are.</p>
         <div class="birthday-sticker">18 <small>and blooming</small></div>
         <div class="letter-section">
-          <div class="letter-heading"><span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><p>a little letter for you</p><span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span></div>
+          <div class="letter-heading"><span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span><p>para sau cause ik how much u love reading letters</p><span><svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></span></div>
           <article class="letter-paper" aria-label="Blank letter space">
             <span class="washi washi-l"></span><span class="washi washi-r"></span>
             <span class="stamp"><svg class="ic"><use href="#i-flower"/></svg><small>2026</small></span>
             <svg class="lc lc-tl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="lc lc-tr" aria-hidden="true"><use href="#i-corner"/></svg><svg class="lc lc-bl" aria-hidden="true"><use href="#i-corner"/></svg><svg class="lc lc-br" aria-hidden="true"><use href="#i-corner"/></svg>
             <svg class="paper-mark" aria-hidden="true"><use href="#i-flower"/></svg>
-            <div class="letter-body"><!-- Your personal letter will go here later. --></div>
+            <div class="letter-body">Hi Iza, Happiest 18th Birthday!! Ik this may not be much, but I hope u like it. I may not be the best at putting my thought into words, but I hope this little surprise
+              reminds you of how much u are appreciated. Thank you for being you, Iza. Thankful ako for all the memories, the conversations, and for allowing me to know different versions of you throughout these years. 
+              I might not always say it, but I'm genuinely grateful to have you in my life. You deserve ALLLL. to feel appreciated, celebrated, and reminded of how much the people around you value your presence.
+               And I hope this serves as a small reminder of that. idk what more to say, nab-blanko na naman akoooo, but I hope you like iiittt!!. the rest, alam mo na yun!! 
+              </div>
           </article>
           <p class="letter-signoff">with love, always <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg></p>
         </div>
@@ -181,7 +207,6 @@
       <footer class="final-footer">a little world made just for you · 2026</footer>
     </section>
   </main>
-
   <script src="script.js"></script>
 </body>
 </html>
