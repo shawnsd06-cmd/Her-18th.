@@ -25,7 +25,7 @@ safe("tap", () => {
 /* ---------- 2. photocards: design + tappable viewer ---------- */
 safe("photos", () => {
   // Little note on the back of each photo (edit these!)
-  const notes = ["soft little moments, kept close", "kindness looks really good on you", "always so genuine", "so thoughtful, in every way", "simply lovely, always"];
+  const notes = ["Softest, pero 'wag niyong subukan", "Kindest, Caring, and most understanding syempre", "pinaka Genuine sa lahat", "sooo sweet for being emphatic, 'wag ka magbago. <3", "and last, Loveliest, and most prettiest sa buong mundooooo <3"];
   const tapes = ["#f6bdd1", "#cfe5d4", "#f9e3a8", "#d7c8f0", "#bfe0f2"];
   const stick = ["heart", "flower", "spark2", "heart", "sparkle"];
   const cards = $$(".photo-card");
